@@ -92,3 +92,7 @@ int main() {
     return 0;
 }
 ```
+
+#Resultados:  
+
+https://github.com/Felipe-N-Fonseca/Ptrheads/blob/main/resultado_Pthreads_1.png
