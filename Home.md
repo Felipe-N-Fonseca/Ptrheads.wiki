@@ -93,6 +93,6 @@ int main() {
 }
 ```
 
-#Resultados:  
+# Print do resultado:  
 
 ![image](https://github.com/Felipe-N-Fonseca/Ptrheads/assets/89118274/678106e5-8237-455f-87c7-9ad0ec5bc541)
