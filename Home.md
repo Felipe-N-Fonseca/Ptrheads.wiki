@@ -95,4 +95,4 @@ int main() {
 
 #Resultados:  
 
-https://github.com/Felipe-N-Fonseca/Ptrheads/blob/main/resultado_Pthreads_1.png
+![https://github.com/Felipe-N-Fonseca/Ptrheads/blob/main/resultado_Pthreads_1.png]
